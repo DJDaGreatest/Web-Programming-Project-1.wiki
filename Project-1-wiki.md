@@ -2,7 +2,7 @@ Project Wiki
 
 Introduction
 
-Welcome to the project wiki for our collaborative mobile app development project using React Native! This project aims to introduce students to modern mobile app design and collaborative software development workflows. We will be developing a cross-platform mobile application using React Native, integrating GitHub for collaboration, code testing, and documentation.
+Welcome to the project wiki for our collaborative web design project! This project aims to introduce students to modern web design principles and collaborative software development workflows. We will be developing a responsive web application using React, integrating GitHub for collaboration, code testing, and documentation.
 
 Project Setup
 
@@ -25,7 +25,7 @@ Display current and sample data automatically updating every second.
 Ability to change the request base URL and sample count.
 Features and Functionality
 
-Mobile App Features
+Web App Features
 View current and sample data per device or component.
 Automatic data updates every second.
 Change request base URL and sample count for data retrieval customization.
@@ -53,5 +53,5 @@ Submission Instructions
 Tag GitHub commits as "Release" for project submission.
 Share the repository link with the instructor for grading.
 Grading Criteria
-Points allocated for various project tasks, including viewing data, mobile app design, and change settings.
-Bonus points for testing and documentation efforts
+Points allocated for various project tasks, including viewing data, web app design, and change settings.
+Bonus points for testing and documentation efforts.
